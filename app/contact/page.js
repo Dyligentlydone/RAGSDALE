@@ -2,7 +2,37 @@ export const metadata = {
   title: "Contact | Ragsdale Design",
 };
 
+"use client";
+
+import { useState } from "react";
+
 export default function ContactPage() {
+  const [status, setStatus] = useState(null);
+
+  const handleSubmit = async (event) => {
+    event.preventDefault();
+    setStatus("Sending...");
+
+    const formData = new FormData(event.target);
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        body: formData,
+      });
+
+      if (!response.ok) {
+        const data = await response.json().catch(() => ({}));
+        throw new Error(data.error || "Something went wrong.");
+      }
+
+      setStatus("Message sent! We’ll reply soon.");
+      event.target.reset();
+    } catch (error) {
+      setStatus(error.message || "Failed to send message.");
+    }
+  };
+
   return (
     <main className="section">
       <div className="container">
@@ -16,6 +46,16 @@ export default function ContactPage() {
             <h3>Ragsdale Design</h3>
             <p>509 Wolverine St, Rockford, MI 49341</p>
             <p>info@ragsdaledesign.com</p>
+            <form className="form" onSubmit={handleSubmit}>
+              <input name="name" placeholder="Full Name" required />
+              <input name="email" type="email" placeholder="Email" required />
+              <input name="phone" placeholder="Phone" />
+              <textarea name="message" placeholder="How can we help?" required />
+              <button className="button primary" type="submit">
+                Send Message
+              </button>
+              {status && <p>{status}</p>}
+            </form>
           </div>
           <div className="card">
             <iframe

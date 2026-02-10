@@ -43,7 +43,7 @@ export default function RootLayout({ children }) {
             <div>
               <h4>Contact</h4>
               <p>info@ragsdaledesign.com</p>
-              <p>Ragsdale Design</p>
+              <p>509 Wolverine St, Rockford, MI 49341</p>
             </div>
             <div>
               <h4>Quick Links</h4>
@@ -51,6 +51,12 @@ export default function RootLayout({ children }) {
               <p><Link href="/quote">Request a Quote</Link></p>
               <p><Link href="/contact">Contact Us</Link></p>
             </div>
+          </div>
+          <div className="container" style={{ marginTop: 24 }}>
+            <p>© 2026 RAGSDALE</p>
+            <p>
+              By: <a href="https://www.dyligent.solutions/">&#123;Dyligent&#125;</a>
+            </p>
           </div>
         </footer>
       </body>
