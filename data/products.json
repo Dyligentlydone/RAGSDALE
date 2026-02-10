@@ -1,0 +1,71 @@
+[
+  {
+    "title": "Print Request",
+    "handle": "print-it-all",
+    "description": "<h2>You want it? We print it!</h2>\n<p>logos | flyers posters brochures advertisements business cards postcards letterhead envelopes EDDM carbonless forms | programs | bookmarks | table tents notepads | booklets | stickers | magnets | calendars door hangers menus lamination small bindery service wide variety of promotional items<br>LARGE-FORMAT PRINTING and much more!</p>",
+    "image": null
+  },
+  {
+    "title": "Yard Signs",
+    "handle": "yard-signs",
+    "description": "<p><meta charset=\"utf-8\">Promote with impact using lightweight, weather-resistant yard signs. Ideal for real estate listings, political campaigns, or local events. Printed in vibrant full color with optional stakes for easy setup.</p>",
+    "image": "https://cdn.shopify.com/s/files/1/0731/0694/8248/files/yardsigns.png?v=1760187369",
+    "localImage": "/products/yard-signs.png"
+  },
+  {
+    "title": "Brochures",
+    "handle": "brochures",
+    "description": "<p><meta charset=\"utf-8\">Showcase your products and services in a clean, organized design. Our brochures are folded and finished with precision, ideal for presentations, menus, or take-home materials. Choose from tri-fold, bi-fold, or z-fold layouts on premium glossy or matte stock.</p>",
+    "image": "https://cdn.shopify.com/s/files/1/0731/0694/8248/files/brochure.png?v=1760187352",
+    "localImage": "/products/brochures.png"
+  },
+  {
+    "title": "Posters",
+    "handle": "posters",
+    "description": "<p><meta charset=\"utf-8\">Turn heads with full-color posters printed on premium paper for a sleek, professional finish. Perfect for events, retail displays, promotions, or artwork. Choose from standard sizes or custom dimensions to bring your vision to life.</p>",
+    "image": "https://cdn.shopify.com/s/files/1/0731/0694/8248/files/poster.png?v=1760187332",
+    "localImage": "/products/posters.png"
+  },
+  {
+    "title": "Presentation Folders",
+    "handle": "presentation-folders",
+    "description": "<p data-start=\"3091\" data-end=\"3376\">Add a touch of professionalism to your proposals, portfolios, and marketing materials. Our custom folders are printed in full color with optional inside pockets and business card slits—perfect for making a lasting impression.</p>",
+    "image": "https://cdn.shopify.com/s/files/1/0731/0694/8248/files/presentationfolders.png?v=1760187309",
+    "localImage": "/products/presentation-folders.png"
+  },
+  {
+    "title": "Stickers / Labels",
+    "handle": "stickers-labels",
+    "description": "<p data-start=\"1844\" data-end=\"2141\">Add personality to your packaging and products with high-quality custom stickers and labels. Available in matte, gloss, clear, and holographic finishes, these durable prints stick to nearly any surface and make your brand stand out.</p>",
+    "image": "https://cdn.shopify.com/s/files/1/0731/0694/8248/files/stickers.png?v=1760187287",
+    "localImage": "/products/stickers-labels.png"
+  },
+  {
+    "title": "Banners",
+    "handle": "banners",
+    "description": "<p><meta charset=\"utf-8\">Make a bold statement indoors or out with our durable banners. Printed in full color on tear-resistant material with reinforced edges and grommets for easy hanging. Perfect for events, storefronts, and trade shows.</p>",
+    "image": "https://cdn.shopify.com/s/files/1/0731/0694/8248/files/banner.png?v=1760187227",
+    "localImage": "/products/banners.png"
+  },
+  {
+    "title": "Flyers",
+    "handle": "flyers",
+    "description": "<p data-start=\"713\" data-end=\"1059\">Get your message out with custom flyers that grab attention and drive action. Ideal for promotions, events, and product launches, our full-color flyers are printed on durable paper with crisp details and vivid color. Available in multiple sizes and finishes to fit your campaign perfectly.</p>",
+    "image": "https://cdn.shopify.com/s/files/1/0731/0694/8248/files/flyer-newsletter1.png?v=1760184637",
+    "localImage": "/products/flyers.png"
+  },
+  {
+    "title": "Rounded Business Cards",
+    "handle": "business-card-rouned",
+    "description": "",
+    "image": "https://cdn.shopify.com/s/files/1/0731/0694/8248/files/RCcards.png?v=1760183570",
+    "localImage": "/products/business-card-rouned.png"
+  },
+  {
+    "title": "Standard Business Cards",
+    "handle": "business-card",
+    "description": "<p>Our Standard Business Cards offer professional quality with every order, ensuring your brand makes a strong impression. Each set includes complimentary hands-on quality control to guarantee flawless results. Plus, benefit from free custom design services tailored to your specifications, delivering polished and effective business cards that represent your business with confidence.</p>\n<ul>\n<li data-start=\"93\" data-end=\"194\">\n<p data-start=\"95\" data-end=\"194\"><strong data-start=\"95\" data-end=\"119\">Premium Look &amp; Feel:</strong> High-quality materials and precision printing make every card stand out.</p>\n</li>\n<li data-start=\"195\" data-end=\"297\">\n<p data-start=\"197\" data-end=\"297\"><strong data-start=\"197\" data-end=\"217\">Flawless Finish:</strong> Each order is carefully inspected to ensure professional, error-free results.</p>\n</li>\n<li data-start=\"298\" data-end=\"408\" data-is-last-node=\"\">\n<p data-start=\"300\" data-end=\"408\" data-is-last-node=\"\"><strong data-start=\"300\" data-end=\"327\">Custom Design Included:</strong> Get a unique, on-brand design created just for your business — at no extra cost.</p>\n</li>\n</ul>",
+    "image": "https://cdn.shopify.com/s/files/1/0731/0694/8248/files/Untitled-3_78af7c03-f81b-4e63-9f31-b8e9b880e831.png?v=1760034201",
+    "localImage": "/products/business-card.png"
+  }
+]
